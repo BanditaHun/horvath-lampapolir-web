@@ -1217,6 +1217,7 @@ body:not(:has(.ai-fab)) .to-top { bottom: 22px; }
 /* === Világos mód – kontraszt-javítások (lábléc, promó, vélemények) === */
 /* A lábléc SÖTÉT marad, ezért a szövege maradjon VILÁGOS */
 :root[data-theme="light"] .site-footer__brandtext span,
+:root[data-theme="light"] .site-footer__pay-txt,
 :root[data-theme="light"] .site-footer__links a,
 :root[data-theme="light"] .site-footer__link,
 :root[data-theme="light"] .site-footer__bottom,
