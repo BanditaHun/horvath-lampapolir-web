@@ -1409,7 +1409,8 @@ body:not(:has(.ai-fab)) .to-top { bottom: 22px; }
 .area-map-lead { color: var(--chrome-dim); margin-bottom: 16px; line-height: 1.6; }
 .area-map { height: 420px; border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(240,180,41,0.32); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
 .area-map__err { display: flex; align-items: center; justify-content: center; height: 100%; color: var(--chrome-dim); }
-.leaflet-container { background: #cbd1d9; }
+/* saját rétegcsoport: a térkép ne takarja ki az alsó Hívás/WhatsApp sávot és a menüt */
+.leaflet-container { background: #cbd1d9; z-index: 0; isolation: isolate; }
 :root[data-theme="light"] .area-map { border-color: #d2d8df; }
 @media (max-width: 640px) { .area-map { height: 340px; } }
 
